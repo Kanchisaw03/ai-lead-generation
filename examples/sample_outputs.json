@@ -1,0 +1,176 @@
+{
+    "market_discovery_output": {
+        "companies": [
+            {
+                "company_name": "Bright Smile Dentistry",
+                "domain": "brightsmile.com",
+                "industry": "dental clinics",
+                "location": "Los Angeles, CA",
+                "discovery_source": "search",
+                "confidence_score": 0.85
+            },
+            {
+                "company_name": "Family Dental Care",
+                "domain": "familydentalcare.com",
+                "industry": "dental clinics",
+                "location": "Los Angeles, CA",
+                "discovery_source": "search",
+                "confidence_score": 0.78
+            }
+        ],
+        "total_found": 2,
+        "search_queries_used": [
+            "dental clinics companies in Los Angeles, CA",
+            "family dentist dental clinics Los Angeles, CA"
+        ],
+        "reasoning_summary": "Discovered 2 companies in dental clinics industry in Los Angeles, CA. Used 2 search queries. Results deduplicated and validated for accessible domains."
+    },
+    "website_intelligence_output": {
+        "business_summary": "Full-service dental clinic offering preventive, cosmetic, and restorative dentistry services for families and individuals.",
+        "tech_stack_signals": {
+            "frameworks": [],
+            "platforms": [
+                "wordpress"
+            ],
+            "tools": [
+                "google_analytics",
+                "google_tag_manager"
+            ],
+            "has_forms": true,
+            "has_chat": false
+        },
+        "automation_gaps": [
+            {
+                "area": "appointment_booking",
+                "indicator": "Contact form and phone number for booking, no online scheduling",
+                "confidence": 0.85
+            },
+            {
+                "area": "patient_intake",
+                "indicator": "No online forms visible for new patient registration",
+                "confidence": 0.7
+            }
+        ],
+        "services_offered": [
+            "Preventive Care",
+            "Cosmetic Dentistry",
+            "Dental Implants",
+            "Emergency Services"
+        ],
+        "website_maturity_score": 0.55,
+        "reasoning_summary": "Website analysis shows a WordPress-based site with basic analytics. Key automation gaps identified in booking and patient intake processes."
+    },
+    "lead_enrichment_output": {
+        "company_size": "10-50 employees",
+        "public_emails": [
+            {
+                "email": "info@brightsmile.com",
+                "type": "generic",
+                "confidence": 0.95
+            },
+            {
+                "email": "appointments@brightsmile.com",
+                "type": "generic",
+                "confidence": 0.88
+            }
+        ],
+        "phone_numbers": [
+            "+1-555-123-4567"
+        ],
+        "linkedin_company_url": "https://linkedin.com/company/brightsmile-dentistry",
+        "industry": "Healthcare",
+        "enrichment_confidence": 0.87,
+        "reasoning_summary": "Enriched brightsmile.com via hunter. Found 2 role-based email(s). Company size: 10-50 employees. Only public/role-based contact data included."
+    },
+    "opportunity_intelligence_output": {
+        "opportunities": [
+            {
+                "problem": "Patients must call or fill out a contact form to book appointments, creating friction and potential lost appointments",
+                "proposed_automation": "Implement online scheduling system with real-time availability, automated confirmations, and calendar sync",
+                "estimated_impact": "Reduce appointment booking friction by 60%, decrease no-shows by 20-30%, save 8-10 hours/week in admin time",
+                "confidence": 0.82,
+                "category": "scheduling",
+                "priority": 1
+            },
+            {
+                "problem": "New patient intake appears to require paper forms or in-person completion",
+                "proposed_automation": "Digital patient intake forms with pre-appointment completion, e-signatures, and EHR integration",
+                "estimated_impact": "Save 15-20 minutes per new patient, improve data accuracy, enhance patient experience",
+                "confidence": 0.75,
+                "category": "customer_intake",
+                "priority": 2
+            }
+        ],
+        "overall_opportunity_score": 0.78,
+        "reasoning_summary": "Identified 2 high-value automation opportunities based on website analysis. Primary focus on scheduling automation with secondary opportunity in patient intake digitization."
+    },
+    "personalization_output": {
+        "personalized_hook": "I noticed Bright Smile Dentistry offers same-day emergency appointments - that's a great patient-first approach that many clinics don't provide.",
+        "proposed_service": "We specialize in helping dental practices streamline patient scheduling with online booking systems that sync with your existing workflow, reducing phone tag and keeping your calendar full.",
+        "value_proposition": "Practices we work with typically see a 25% reduction in no-shows and save their front desk team 8-10 hours per week that can be redirected to patient care.",
+        "tone": "professional",
+        "personalization_elements": {
+            "company_specific": [
+                "Same-day emergency appointments",
+                "Family-focused practice"
+            ],
+            "industry_specific": [
+                "Dental scheduling challenges",
+                "Patient no-shows"
+            ],
+            "pain_points_addressed": [
+                "Phone-based booking friction",
+                "Staff time on scheduling"
+            ]
+        },
+        "reasoning_summary": "Created personalization referencing their same-day appointment offering and focusing on the scheduling automation opportunity identified in website analysis."
+    },
+    "email_generation_output": {
+        "subject": "Quick Question About Bright Smile's Appointment Process",
+        "email_body": "Hi Bright Smile team,\n\nI noticed you offer same-day emergency appointments - that's a patient-first approach that really stands out.\n\nI'm curious: are you still managing most bookings over the phone? Many dental practices we work with have found that online scheduling reduces no-shows by about 25% while freeing up front desk staff for what matters most - patient care.\n\nWould you be open to a brief 15-minute call to explore whether this could help your practice?\n\nBest regards,\n[Your Name]\n[Your Company]\n\nP.S. Not interested? Just reply 'unsubscribe' and I'll make sure you don't hear from me again.",
+        "tone": "professional",
+        "personalization_elements": [
+            "Referenced same-day appointments",
+            "Mentioned front desk efficiency",
+            "Specific 25% no-show reduction stat"
+        ],
+        "compliance_checklist": {
+            "has_opt_out": true,
+            "no_false_urgency": true,
+            "sender_identified": true,
+            "no_deceptive_subject": true
+        },
+        "reasoning_summary": "Generated email with personalized hook from website observation, clear value proposition, low-commitment CTA, and compliant opt-out mechanism."
+    },
+    "compliance_risk_output": {
+        "approved": true,
+        "risk_level": "low",
+        "checks_performed": [
+            {
+                "check": "email_content_compliance",
+                "passed": true,
+                "notes": "Email content is compliant"
+            },
+            {
+                "check": "contact_type",
+                "passed": true,
+                "notes": "Role-based email (allowed)"
+            },
+            {
+                "check": "data_source_api_enrichment",
+                "passed": true,
+                "notes": "Data source 'api_enrichment' is acceptable"
+            },
+            {
+                "check": "spam_indicators",
+                "passed": true,
+                "notes": "No spam indicators"
+            }
+        ],
+        "rejection_reason": null,
+        "recommendations": [
+            "Proceed with outreach - all checks passed"
+        ],
+        "reasoning_summary": "All 4 compliance checks passed. Risk level: low. Approved for outreach."
+    }
+}
